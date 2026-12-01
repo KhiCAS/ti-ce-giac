@@ -1335,6 +1335,9 @@ extern const unary_function_ptr * const  at_simp2;
 extern const unary_function_ptr * const  at_simplex_reduce;
 extern const unary_function_ptr * const  at_simplifier;
 extern const unary_function_ptr * const  at_simplify;
+#ifdef WITH_STEPS
+extern const unary_function_ptr * const  at_showsteps;
+#endif
 extern const unary_function_ptr * const  at_simult;
 extern const unary_function_ptr * const  at_sin;
 extern const unary_function_ptr * const  at_sin2costan;

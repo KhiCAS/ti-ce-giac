@@ -703,6 +703,9 @@ at_segment,
 at_seq,
 at_series,
 at_set_pixel,
+#ifdef WITH_STEPS
+at_showsteps,
+#endif
 //at_shift,
 //at_shift_phase,
 //at_shiftsto,

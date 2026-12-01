@@ -703,6 +703,9 @@
 {"seq",0| 1,9,13},
 {"series",0,9,13},
 {"set_pixel",0,9,13},
+#ifdef WITH_STEPS
+{"showsteps",0| 1,9,13},
+#endif
 //{"shift",0,9,13},
 //{"shift_phase",0,9,13},
 //{"shiftsto",0| 1,9,13},
